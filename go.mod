@@ -3,8 +3,8 @@ module github.com/gospider007/cmd
 go 1.27.0
 
 require (
-	github.com/gospider007/conf v0.0.0-20261215060552-b54c03af96f1
-	github.com/gospider007/gson v0.0.0-20261215060554-59fba883d328
+	github.com/gospider007/conf v0.0.0-20261215060646-4b9143bca7ec
+	github.com/gospider007/gson v0.0.0-20261215060648-f32e6ab4ed9a
 	github.com/gospider007/tools v0.0.0-20261215060554-dcd477ad1b9d
 	github.com/kr/pty v1.1.8
 )
