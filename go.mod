@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/gospider007/conf v0.0.0-20261223055706-00522a8debfb
-	github.com/gospider007/gson v0.0.0-20261223055708-73a1c7aa356d
+	github.com/gospider007/gson v0.0.0-20261225024810-e98f1ab5c3eb
 	github.com/gospider007/tools v0.0.0-20261223055615-b40152754f66
 	github.com/kr/pty v1.1.8
 )
